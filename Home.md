@@ -1,0 +1,1 @@
+![](https://github.com/alpakhatri/discount-calculator/blob/master/src/main/resources/ClassDiagram.png)
